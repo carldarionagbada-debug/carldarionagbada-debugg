@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 Carl Darion Agbada<br>CS Student | Aspiring Software Engineer.<br><br>Exploring AI, ML, and software development. Building and learning one project at a time.<br><br>Focus Areas<br>Artificial Intelligence & Machine Learning<br>Software Engineering & System Design<br>Building practical projects and experiments
 
 
